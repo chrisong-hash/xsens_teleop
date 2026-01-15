@@ -1,0 +1,26 @@
+# Xsens to GMR Bridge Requirements
+# Note: GMR should be installed separately with: pip install -e GMR/
+
+# ROS2 dependencies (install via apt)
+# ros-humble-desktop or ros-humble-ros-base
+
+# Python dependencies for GMR (already in GMR/setup.py, listed here for reference)
+# loop_rate_limiters
+# mink
+# mujoco
+# numpy
+# scipy
+# qpsolvers[proxqp]
+# rich
+# tqdm
+# opencv-python
+# natsort
+# psutil
+# smplx @ git+https://github.com/vchoutas/smplx
+# protobuf
+# redis[hiredis]
+# imageio[ffmpeg]
+
+# Additional ROS2 Python packages
+rclpy
+
